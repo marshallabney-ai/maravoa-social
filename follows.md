@@ -33,7 +33,15 @@ Added by the `hal-instagram-weekly` task (Marshall's "Yes, weekly", Nov 8, 2026)
 | @crystal.b.hair | Crystal Bouquet, Des Moines stylist, cuts and vivid color, 855, books through GlossGenius | Independent stylist on a competitor tool | 2026-11-19 |
 | @createdbyabbyllc | Abby McReynolds, Ankeny, IA licensed stylist, 421, books through Square | Independent stylist (own LLC) on a general scheduler | 2026-11-19 |
 | @vanntasticschair | Wichita, KS master barber-stylist, 1.7K, own booking site | Independent barber-stylist | 2026-11-19 |
+| @deloramaygloss | Delora May, Columbia, MO stylist and educator, owner of GLOSS COMO, 3K | Small salon owner, mid-Missouri | 2026-11-26 |
+| @thehairsorciere | Allie Linder, Columbia, MO color specialist renting at Aura Salon Studios, 982, books through GlossGenius | Suite renter on a competitor tool | 2026-11-26 |
+| @colorme.lauren | Lauren Hall, Springfield, MO stylist, 515, books through Square | Independent stylist on a general scheduler | 2026-11-26 |
+| @kaitlinrose_mccarty | Kaitlin Rose McCarty, Springfield, MO stylist, KRM Salons in Sola Springfield, 728, books through GlossGenius | Suite owner on a competitor tool | 2026-11-26 |
+| @rachelle_behindthechair | Rachelle, Columbia, MO stylist in Canvas Salon Suites, 630, books through Square | Suite renter on a general scheduler | 2026-11-26 |
+| @aurasalonstudios | Aura Salon Studios, Columbia, MO private salon suite building, 536 | Every renter there is a fit | 2026-11-26 |
 
 Skipped Nov 12: @ellaraesuites (Ferguson, MO suite building; bio says the owner is 17, so not followed); @touchedbyt.tal (profile not found, handle likely truncated); large or out-of-region accounts from the same tags.
 
 Skipped Nov 19 (from #desmoineshairstylist and #wichitahairstylist): @styledxsophies, @lexscosjourney and @hair_by_haddie (salon employees or assistants, not independent); salon business accounts from the same tags.
+
+Skipped Nov 26 (from #columbiamohair, #columbiamohairstylist and #springfieldmohairstylist): @thatstylistliv (works at a salon, not clearly independent); @purpose_inbeauty and @brittanynalianhair (newest tagged posts over a year old); @skyler_lee (not checked this run).
