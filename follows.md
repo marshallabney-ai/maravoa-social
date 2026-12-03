@@ -39,9 +39,17 @@ Added by the `hal-instagram-weekly` task (Marshall's "Yes, weekly", Nov 8, 2026)
 | @kaitlinrose_mccarty | Kaitlin Rose McCarty, Springfield, MO stylist, KRM Salons in Sola Springfield, 728, books through GlossGenius | Suite owner on a competitor tool | 2026-11-26 |
 | @rachelle_behindthechair | Rachelle, Columbia, MO stylist in Canvas Salon Suites, 630, books through Square | Suite renter on a general scheduler | 2026-11-26 |
 | @aurasalonstudios | Aura Salon Studios, Columbia, MO private salon suite building, 536 | Every renter there is a fit | 2026-11-26 |
+| @hairbykarleyjade | Karley Barrett, Oklahoma City and Tulsa blonde and extensions stylist, 1.5K, books through Square | Independent stylist on a general scheduler | 2026-12-03 |
+| @chloehillhair | Chloe Hill, Tulsa stylist at @jaraherron, 446, books through a booking link | Independent stylist taking new clients | 2026-12-03 |
+| @olivia.castleberry.hair | Olivia, Tulsa stylist and co-owner of @goldensalontulsa, 5.3K | Small salon owner and independent stylist | 2026-12-03 |
+| @genesis.kali | Genesis, Oklahoma City install stylist, 3.4K, books through GlossGenius | Independent stylist on a competitor tool | 2026-12-03 |
+| @hairby_aubreyy | Aubrey, Edmond, OK blonding and extension stylist at The Lair, 607 | Independent stylist, posts price list and policies | 2026-12-03 |
+| @amycarrollhair | Amy Carroll, Oklahoma City extensions and color, 1.3K, books through Boulevard | Independent stylist on a competitor tool | 2026-12-03 |
 
 Skipped Nov 12: @ellaraesuites (Ferguson, MO suite building; bio says the owner is 17, so not followed); @touchedbyt.tal (profile not found, handle likely truncated); large or out-of-region accounts from the same tags.
 
 Skipped Nov 19 (from #desmoineshairstylist and #wichitahairstylist): @styledxsophies, @lexscosjourney and @hair_by_haddie (salon employees or assistants, not independent); salon business accounts from the same tags.
 
 Skipped Nov 26 (from #columbiamohair, #columbiamohairstylist and #springfieldmohairstylist): @thatstylistliv (works at a salon, not clearly independent); @purpose_inbeauty and @brittanynalianhair (newest tagged posts over a year old); @skyler_lee (not checked this run).
+
+Skipped Dec 3 (from #tulsahairstylist and #okchairstylist): @a.browninttown (fitness creator, not a stylist). Rotated to Tulsa and Oklahoma City this week.
