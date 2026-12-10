@@ -45,6 +45,12 @@ Added by the `hal-instagram-weekly` task (Marshall's "Yes, weekly", Nov 8, 2026)
 | @genesis.kali | Genesis, Oklahoma City install stylist, 3.4K, books through GlossGenius | Independent stylist on a competitor tool | 2026-12-03 |
 | @hairby_aubreyy | Aubrey, Edmond, OK blonding and extension stylist at The Lair, 607 | Independent stylist, posts price list and policies | 2026-12-03 |
 | @amycarrollhair | Amy Carroll, Oklahoma City extensions and color, 1.3K, books through Boulevard | Independent stylist on a competitor tool | 2026-12-03 |
+| @madimason_forevercolor | Madi Mason, Little Rock color specialist at Sola Salons, 1.3K, books through Vagaro | Suite renter on a competitor tool | 2026-12-10 |
+| @christinaowenshair | Christina Owens, Little Rock blonde and lived-in color stylist, 509 | Independent stylist | 2026-12-10 |
+| @hairbydyce | Paradyce, Little Rock braider, 9+ years, 7.7K, books through Acuity | Independent braider on a general scheduler | 2026-12-10 |
+| @tali.creates | Tali Douglas, Hillcrest Little Rock color specialist at Bloom Salon, 1.9K, books through Mangomint | Colorist on a competitor tool | 2026-12-10 |
+| @styledbylynia | Lynia, Little Rock braider, books by DM, 407 | Independent braider booking by DM | 2026-12-10 |
+| @zahair.co | Little Rock hairstylist, 1.3K, books through Acuity | Independent stylist on a general scheduler | 2026-12-10 |
 
 Skipped Nov 12: @ellaraesuites (Ferguson, MO suite building; bio says the owner is 17, so not followed); @touchedbyt.tal (profile not found, handle likely truncated); large or out-of-region accounts from the same tags.
 
