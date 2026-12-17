@@ -30,6 +30,10 @@ One row per post. Times are 7:00 PM Central unless noted. Status values:
 | 2026-12-16 Wed | instagram-2026-12-14/posts/02-formula-and-history.md | -6090350408848357818 | scheduled |
 | 2026-12-18 Fri | instagram-2026-12-14/posts/03-money-you-can-read.md | -7499918572335576846 | scheduled |
 | 2026-12-20 Sun | instagram-2026-12-14/posts/04-one-place-for-the-chair.md | -4727002514484672697 | scheduled |
+| 2026-12-21 Mon | instagram-2026-12-21/posts/01-recurring-and-conflicts.md | -8029152931783817473 | draft |
+| 2026-12-23 Wed | instagram-2026-12-21/posts/02-on-your-phone.md | 2096877209595560675 | draft |
+| 2026-12-26 Sat | instagram-2026-12-21/posts/03-your-payout-account.md | 7757690688341492245 | draft |
+| 2026-12-27 Sun | instagram-2026-12-21/posts/04-your-calendar-your-way.md | -2991427756482082481 | draft |
 
 
 Nov 15, 2026: the eight rows from 2026-11-23 to 2026-12-06 were created as Metricool drafts (7:00 PM Central) by a Hal session worker for Marshall's Nov 19 to 28 trip, awaiting Marshall's approval.
