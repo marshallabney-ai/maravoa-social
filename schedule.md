@@ -30,10 +30,10 @@ One row per post. Times are 7:00 PM Central unless noted. Status values:
 | 2026-12-16 Wed | instagram-2026-12-14/posts/02-formula-and-history.md | -6090350408848357818 | scheduled |
 | 2026-12-18 Fri | instagram-2026-12-14/posts/03-money-you-can-read.md | -7499918572335576846 | scheduled |
 | 2026-12-20 Sun | instagram-2026-12-14/posts/04-one-place-for-the-chair.md | -4727002514484672697 | scheduled |
-| 2026-12-21 Mon | instagram-2026-12-21/posts/01-recurring-and-conflicts.md | -8029152931783817473 | draft |
-| 2026-12-23 Wed | instagram-2026-12-21/posts/02-on-your-phone.md | 2096877209595560675 | draft |
-| 2026-12-26 Sat | instagram-2026-12-21/posts/03-your-payout-account.md | 7757690688341492245 | draft |
-| 2026-12-27 Sun | instagram-2026-12-21/posts/04-your-calendar-your-way.md | -2991427756482082481 | draft |
+| 2026-12-21 Mon | instagram-2026-12-21/posts/01-recurring-and-conflicts.md | -8029152931783817473 | scheduled |
+| 2026-12-23 Wed | instagram-2026-12-21/posts/02-on-your-phone.md | 2096877209595560675 | scheduled |
+| 2026-12-26 Sat | instagram-2026-12-21/posts/03-your-payout-account.md | 7757690688341492245 | scheduled |
+| 2026-12-27 Sun | instagram-2026-12-21/posts/04-your-calendar-your-way.md | -2991427756482082481 | scheduled |
 
 
 Nov 15, 2026: the eight rows from 2026-11-23 to 2026-12-06 were created as Metricool drafts (7:00 PM Central) by a Hal session worker for Marshall's Nov 19 to 28 trip, awaiting Marshall's approval.
@@ -55,3 +55,5 @@ Dec 3, 2026: Marshall approved the Dec 7 to 13 batch, app message 4:20 PM Centra
 Dec 5, 2026: Marshall approved the Dec 7 to 13 batch again in chat ("Approve the Instagram batch."; approver Marshall; recorder Hal session worker, Claude Opus 5.5). A Metricool read the same day (getScheduledPosts, blog 7971325) already showed all four (Dec 7, 9, 11, 13, 7:00 PM Central) as draft false, provider status PENDING, autoPublish true, same uuids, before the approval was applied, so no Metricool update was made. The four rows above stay scheduled.
 
 Dec 11, 2026: Marshall approved the Dec 14 to 20 batch in the Hal chat ("I approve the Instagram batch."; approver Marshall; recorder Hal session, Claude Opus 5.5). All four switched from draft to scheduled in Metricool at about 10:23 AM Central; every update returned draft false with the same uuid, 7:00 PM Central on Dec 14, 16, 18 and 20, content unchanged.
+
+Dec 21, 2026: Marshall approved the Dec 21 to 27 batch in the Hal chat ("Approve the instagram posts for this week"; approver Marshall; recorder Hal session, Claude Opus 5.5). All four switched from draft to scheduled in Metricool at about 7:40 AM Central; every update returned draft false with the same uuid, 7:00 PM Central on Dec 21, 23, 26 and 27, content unchanged.
