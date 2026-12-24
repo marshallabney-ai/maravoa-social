@@ -51,6 +51,12 @@ Added by the `hal-instagram-weekly` task (Marshall's "Yes, weekly", Nov 8, 2026)
 | @tali.creates | Tali Douglas, Hillcrest Little Rock color specialist at Bloom Salon, 1.9K, books through Mangomint | Colorist on a competitor tool | 2026-12-10 |
 | @styledbylynia | Lynia, Little Rock braider, books by DM, 407 | Independent braider booking by DM | 2026-12-10 |
 | @zahair.co | Little Rock hairstylist, 1.3K, books through Acuity | Independent stylist on a general scheduler | 2026-12-10 |
+| @oakeandmane | Jacey, Nebraska color and extension specialist with a studio at Sola Salons, 935 | Suite renter, the core audience | 2026-12-24 |
+| @hairxabbyt | Abby Tasler, Lincoln, NE stylist at Sleek Hair Studio, 453, books through Square | Stylist on a general scheduler | 2026-12-24 |
+| @hairxhallye | Hallye Winer, Nebraska stylist, 547, books through GlossGenius | Stylist on a competitor tool | 2026-12-24 |
+| @hair.x.atlee | Atlee Hansmeyer, Lincoln, NE independent stylist at SoloElite Studios, 411, books through Square | Independent stylist on a general scheduler | 2026-12-24 |
+| @tlbbeauty | Taylor, Fayetteville, AR stylist at The Capital Salon Suites, 617, books through Phorest | Suite renter on a competitor tool | 2026-12-24 |
+| @nwahairbykay | Kaylee Weber, Rogers, AR blonde and extension stylist, 507 | Stylist building her own book | 2026-12-24 |
 
 Skipped Nov 12: @ellaraesuites (Ferguson, MO suite building; bio says the owner is 17, so not followed); @touchedbyt.tal (profile not found, handle likely truncated); large or out-of-region accounts from the same tags.
 
@@ -59,3 +65,5 @@ Skipped Nov 19 (from #desmoineshairstylist and #wichitahairstylist): @styledxsop
 Skipped Nov 26 (from #columbiamohair, #columbiamohairstylist and #springfieldmohairstylist): @thatstylistliv (works at a salon, not clearly independent); @purpose_inbeauty and @brittanynalianhair (newest tagged posts over a year old); @skyler_lee (not checked this run).
 
 Skipped Dec 3 (from #tulsahairstylist and #okchairstylist): @a.browninttown (fitness creator, not a stylist). Rotated to Tulsa and Oklahoma City this week.
+
+Skipped Dec 24 (from #lincolnhairstylist and #fayettevillearhairstylist): @audreycutsandcolors (student); @hairbyregs (appears to be a salon employee); @hairby._mak (Lincoln, California) and @carlamariehairstylist (North Carolina), out of region. Rotated to Nebraska and northwest Arkansas this week.
